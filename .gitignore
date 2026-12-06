@@ -1,0 +1,13 @@
+/data/
+/programs/
+/runs/
+/results/
+/build/
+/plots/
+/.env/
+/.venv/
+/scripts/.state/
+/scripts/baselines/adapted/
+__pycache__/
+*.py[cod]
+*.log

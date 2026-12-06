@@ -1,0 +1,4 @@
+# Main runner and deterministic public input conversion (Python 3.11+).
+pandas==3.0.1
+psutil>=5.9,<8
+matplotlib>=3.7,<4

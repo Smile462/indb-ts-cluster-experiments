@@ -1,0 +1,53 @@
+{
+  "schema": "experiment-warmup-formal-mean-v3",
+  "warmups_per_point": 1,
+  "formal_per_point": 5,
+  "page_points": 10240,
+  "chunk_pages": 8,
+  "theta_page": 0.8,
+  "theta_chunk": 0.8,
+  "seed": 24301,
+  "heartbeat_seconds": 0,
+  "query_timeout_seconds": 3600,
+  "import_timeout_seconds": 86400,
+  "startup_timeout_seconds": 600,
+  "iotdb_port": 18961,
+  "postgresql_port": 18963,
+  "iotdb_heap_gb": 12,
+  "methods": [
+    "Raw-K",
+    "Raw-M",
+    "Page-K",
+    "Page-M",
+    "Chunk-K",
+    "Chunk-M"
+  ],
+  "quality_methods": [
+    "Raw-K",
+    "Raw-M",
+    "Page-K",
+    "Page-M",
+    "FrOKShape",
+    "WFCM",
+    "PAM-DTW",
+    "MuSL",
+    "Time2Feat",
+    "Chunk-K",
+    "Chunk-M"
+  ],
+  "primary_metric": "engine_query_seconds",
+  "timing": "engine execution including reads, sampling, correction, merge and clustering; exclude client/network/startup/output/RI; external learners use engine-read + external-algorithm time with explicit execution scope",
+  "formal_per_point_by_section": {
+    "8.2": 5,
+    "8.3": 5,
+    "8.4": 5,
+    "8.5": 3
+  },
+  "query_timeout_seconds_by_section": {
+    "8.2": 1000,
+    "8.3": 1000,
+    "8.4": 1000,
+    "8.5": 3600
+  },
+  "protocol_revision": "section-budget-repeat-v1"
+}

@@ -1,0 +1,615 @@
+[
+  {
+    "upstream": "python/time2feat-main/t2f/__init__.py",
+    "destination": "time2feat/t2f/__init__.py",
+    "sha256": "e6785bad0c6b5fc1508c2f366e9e71ce39223504b5e8cb424e307f574c75aa29"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/checkpoint/__init__.py",
+    "destination": "time2feat/t2f/checkpoint/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/data/dataset.py",
+    "destination": "time2feat/t2f/data/dataset.py",
+    "sha256": "62961c7f0a5d3c74cb3076646343f1181ee99b3637cbc4c24edb6d656d2c0f53"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/data/reader.py",
+    "destination": "time2feat/t2f/data/reader.py",
+    "sha256": "6b05368de4dd8865a5774a75e5fd05d1eb3856399537e59b87f4d4d052411a9b"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/checkpoint/__init__.py",
+    "destination": "time2feat/t2f/data/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/extraction/extractor.py",
+    "destination": "time2feat/t2f/extraction/extractor.py",
+    "sha256": "bc24aa67626bd59fddb98db6291bbac1e04ae941a6c773e9615b7f10a5636125"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/extraction/extractor_pair.py",
+    "destination": "time2feat/t2f/extraction/extractor_pair.py",
+    "sha256": "b80e7a36860031575397b77539ce4edd6d6dc0b9d1b377cc1672b21f59f01aab"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/extraction/extractor_single.py",
+    "destination": "time2feat/t2f/extraction/extractor_single.py",
+    "sha256": "96b0fde7f4a70919dbcac2f7926894919c1a7b7c834bca5aae29cbd00d964a5c"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/checkpoint/__init__.py",
+    "destination": "time2feat/t2f/extraction/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/model/clustering.py",
+    "destination": "time2feat/t2f/model/clustering.py",
+    "sha256": "bb0e290332986dddcd17c5854446ffba7a1d71bca02a787b46cbf9fdafe9529a"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/model/preprocessing.py",
+    "destination": "time2feat/t2f/model/preprocessing.py",
+    "sha256": "4095ab9889965119df6933ed8656c2759ced7b0bf25ed9f08988154dc55539f3"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/checkpoint/__init__.py",
+    "destination": "time2feat/t2f/model/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/ranking/algorithms.py",
+    "destination": "time2feat/t2f/ranking/algorithms.py",
+    "sha256": "1c0632da540b6be9b8ca1d43166e28c3bca4382e26deb746b91728bc9f8883c9"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/ranking/baseline.py",
+    "destination": "time2feat/t2f/ranking/baseline.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/ranking/ensemble.py",
+    "destination": "time2feat/t2f/ranking/ensemble.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/ranking/wrapper.py",
+    "destination": "time2feat/t2f/ranking/wrapper.py",
+    "sha256": "2f4d73073f5bcf44e65ed0a2089a9915264d1d78d487c09712a511e6f99e4fcf"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/checkpoint/__init__.py",
+    "destination": "time2feat/t2f/ranking/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/selection/PFA.py",
+    "destination": "time2feat/t2f/selection/PFA.py",
+    "sha256": "ac3122dd9d555d54be26387ab0d5ddf48ea2122946bcb6072e2253377f5b3978"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/selection/search.py",
+    "destination": "time2feat/t2f/selection/search.py",
+    "sha256": "3363763dd467be80caf393d9d747d36091b90bcb7474a40fdd084b08d1a48796"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/selection/selection.py",
+    "destination": "time2feat/t2f/selection/selection.py",
+    "sha256": "c499dd17e4979c057333ce4d09889196fa1bb264058f47502ac6c3963055e8ae"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/checkpoint/__init__.py",
+    "destination": "time2feat/t2f/selection/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/utils/importance_old.py",
+    "destination": "time2feat/t2f/utils/importance_old.py",
+    "sha256": "cccf38ad7e54d510e7b2b8676510dc03506f6d3171ba3987b9df9178349872e7"
+  },
+  {
+    "upstream": "python/time2feat-main/t2f/checkpoint/__init__.py",
+    "destination": "time2feat/t2f/utils/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/compute_cluster_index.m",
+    "destination": "musla/functions/compute_cluster_index.m",
+    "sha256": "9f16e67c0051b2b852620a7d51cbda7f97d08ed00408ea5d44caf40742e13f16"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/compute_nmi.m",
+    "destination": "musla/functions/compute_nmi.m",
+    "sha256": "e681228200aaa272f866fbc865f5b34ea146e6f8f4cc0e2bb8e7b73370e556dc"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/derivation_of_MUSLA_S.m",
+    "destination": "musla/functions/derivation_of_MUSLA_S.m",
+    "sha256": "200f2b2b15c871e84d335a2f75ad8cc2d69ef85d2694311daa7775647ac3a006"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/derivation_of_USLA_S.m",
+    "destination": "musla/functions/derivation_of_USLA_S.m",
+    "sha256": "68a2937dc916ee32f1c5e8f5d97072bb8d6625e3398a5b6abb8bf718628d7381"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/distance_longseries_shortseries.m",
+    "destination": "musla/functions/distance_longseries_shortseries.m",
+    "sha256": "0ea769c4c06d5dcb5ed64cf624516fe4fc246d5c222526b5d2c74762aac5dfb5"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/distance_timeseries_Cap_shapelets.m",
+    "destination": "musla/functions/distance_timeseries_Cap_shapelets.m",
+    "sha256": "0cfd9323ce78af2b35a6a8bff73425b3ad0d4bc1a6542d02bd94d0a1ff9e4c1d"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/distance_timeseries_shapelet_norm.m",
+    "destination": "musla/functions/distance_timeseries_shapelet_norm.m",
+    "sha256": "0b65f4a60ef3ed1054b631760e16d1bfb83083a1add5a3029d48d13673131384"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/eig1.m",
+    "destination": "musla/functions/eig1.m",
+    "sha256": "e4aefb03d523cd4f2f0cb8a732336eb88f666904537db59b94eaa3aed44c4d3a"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/eig_NJW.m",
+    "destination": "musla/functions/eig_NJW.m",
+    "sha256": "fab43e21dd3d944f7c8f16166499975ebbee08eaf1bba19b6b135323d51af110"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/EProjSimplex_new.m",
+    "destination": "musla/functions/EProjSimplex_new.m",
+    "sha256": "1ce7f163f2059b3be1768599e1319ac55d05841682f75bf916e4807bc74e5c8d"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/EuDist2.m",
+    "destination": "musla/functions/EuDist2.m",
+    "sha256": "0c88d48209f990fdf0686efa1a9bb2efb37221f744b7ea5022b7d5e19aa2de31"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/function_value.m",
+    "destination": "musla/functions/function_value.m",
+    "sha256": "36bf00205d4a615d63ff2daa927d93fde44b7f34a6cc6eb339a04ada10bfa524"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/function_value_MUSLA_Simplify.m",
+    "destination": "musla/functions/function_value_MUSLA_Simplify.m",
+    "sha256": "103e7470ad3f43beeb729a7a43daeffb873b2c63ce843885a934363ab3564fb0"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/function_value_USLA_Simplify.m",
+    "destination": "musla/functions/function_value_USLA_Simplify.m",
+    "sha256": "a9364023407f08b9c7473d8f4b8a5a432f04c74f3d5f19fc9d64a43b61fa74cd"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/initialization_s.m",
+    "destination": "musla/functions/initialization_s.m",
+    "sha256": "3638066fe040595c78fdd4580a363a9c9038e323c817363cffebedae0820edfd"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/initialization_shapelets.m",
+    "destination": "musla/functions/initialization_shapelets.m",
+    "sha256": "fceac3d8ba76c364d0bb98ac073591ef37d834eefaaf7060cad606a7bf8d5133",
+    "edits": [
+      [
+        2,
+        3,
+        [
+          "    Lmin_value = max(1, floor(0.03*Lmin_j*nD));\n"
+        ]
+      ],
+      [
+        12,
+        13,
+        [
+          "        for k_j =1:5\n"
+        ]
+      ],
+      [
+        33,
+        34,
+        [
+          "    Lmin_value = max(1, floor(0.03*Lmin_j*nD));\n"
+        ]
+      ]
+    ]
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/litekmeans.m",
+    "destination": "musla/functions/litekmeans.m",
+    "sha256": "e05fe4887b4e1020efc969853e3ebffd02bb4e6f3541b237e42752a71e4de351"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/my_kmeans.m",
+    "destination": "musla/functions/my_kmeans.m",
+    "sha256": "60ac00a2d15663385cef0e0e725ec0ccef7dcc7b82b87891583d3120ab311872"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/RandIndex.m",
+    "destination": "musla/functions/RandIndex.m",
+    "sha256": "2e2d912f7bab8b251ec9a0e758f2d1433001d9aeef89bb7150b9603341b724cb"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/read_file.m",
+    "destination": "musla/functions/read_file.m",
+    "sha256": "09fd7fcb9b1714ba47c621dbf13c59907f18c22a34810d4fbbf3b9f781714271"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/reshape_y_ture.m",
+    "destination": "musla/functions/reshape_y_ture.m",
+    "sha256": "f91b15b10e57ea06677426c8d2b882e875ac3ba66c34c89206727882ca434b7a"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/segment_obtain.m",
+    "destination": "musla/functions/segment_obtain.m",
+    "sha256": "fc826693d19c31fcc2ba3cd4c054352f482d14dc28af9530a6821dc9a965e02e"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/shapelet_similarity.m",
+    "destination": "musla/functions/shapelet_similarity.m",
+    "sha256": "dfb1e3d213bf6806554c1d5a2bbf8e11988106898e6bb1d250595ba5425d8203"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/shapelet_similarity_norm.m",
+    "destination": "musla/functions/shapelet_similarity_norm.m",
+    "sha256": "b2d93ed4b4ef4258e2e58170053caf7b9aa7c126c19ff655e298dfe1e663438e"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/Spectral_timeseries_similarity.m",
+    "destination": "musla/functions/Spectral_timeseries_similarity.m",
+    "sha256": "8add01465245636bc5920a19d8ad97e225ef4435817323ec6de7e529c5950be1"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/update_MUSLA_AY.m",
+    "destination": "musla/functions/update_MUSLA_AY.m",
+    "sha256": "e56640c925f0806328184b2bd22ac4c1a810cb99b13720741ae0484209f13662"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/update_MUSLA_S.m",
+    "destination": "musla/functions/update_MUSLA_S.m",
+    "sha256": "7fd6a9a4abefa3175b95940d2e70e2752accf09fa462871ab75728bc59239274"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/update_USLA_AY.m",
+    "destination": "musla/functions/update_USLA_AY.m",
+    "sha256": "b16c27b3ebfa65d66e4053269e349a48e9dfcda84f2fe3b384f7923bc01eabe2"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/update_USLA_S.m",
+    "destination": "musla/functions/update_USLA_S.m",
+    "sha256": "0a788414d50c798289b0f3fd04d5cdd92dca1343a7e4efc3012d03dc56a0f0c4"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/update_W.m",
+    "destination": "musla/functions/update_W.m",
+    "sha256": "2a7c0c29f813b0a5517361080b7ab9eba1a1cc8dd071739b49b666d898aceb2e"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/update_Y.m",
+    "destination": "musla/functions/update_Y.m",
+    "sha256": "e0fe09050267dfb83ac85281fe1a9d218a6742300b808721c7e32aeafe974bc6"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/z_normlization.m",
+    "destination": "musla/functions/z_normlization.m",
+    "sha256": "5247ffe9029b7cbee8c209310f1b602575824b355c9103a775fefa2f25bd667f"
+  },
+  {
+    "upstream": "matlab/MUSLA-code-main/MUSLA-code-main/functions/z_regularization.m",
+    "destination": "musla/functions/z_regularization.m",
+    "sha256": "e00c52ebe585e32561cc655dbcc9a258dccdee819e01e59a52ca860153afb70b"
+  },
+  {
+    "upstream": "java/src/main/java/org/FrOKShape.java",
+    "destination": "java/org/FrOKShape.java",
+    "sha256": "23ed1fa4152a44d78984f69596d892c9d964df0cc00e0b8b9b5b376d0431c49b",
+    "edits": [
+      [
+        55,
+        56,
+        [
+          "        Random random = new Random(Long.getLong(\"section85.seed\", 24301L));\n"
+        ]
+      ]
+    ]
+  },
+  {
+    "upstream": "java/src/main/java/org/PAM.java",
+    "destination": "java/org/PAM.java",
+    "sha256": "ef726268d275b35d22c86537329349a2050b2455ba27f250a94031f35f86edb0",
+    "edits": [
+      [
+        3,
+        3,
+        [
+          "import java.util.Arrays;\n"
+        ]
+      ],
+      [
+        6,
+        6,
+        [
+          "/** Exact sequential reference PAM with per-fit DTW caching. Single-threaded. */\n"
+        ]
+      ],
+      [
+        7,
+        11,
+        [
+          "    private final List<double[]> data;\n",
+          "    private final int clusterNum;\n",
+          "    private int[] labels;\n",
+          "    // Strict upper triangle; NaN means not computed. No cache survives fit().\n",
+          "    private double[][] distances;\n",
+          "    private double[] previousRow = new double[0], currentRow = new double[0];\n",
+          "    private long distanceComputations, cacheHits, fitStarted, lastProgress;\n"
+        ]
+      ],
+      [
+        12,
+        13,
+        [
+          "    public PAM(List<double[]> data, int seqLen, int clusterNum) {\n",
+          "        if (data.isEmpty() || clusterNum < 1 || clusterNum > data.size())\n",
+          "            throw new IllegalArgumentException(\"Require 1 <= k <= n\");\n",
+          "        for (double[] row : data) {\n",
+          "            if (row.length != seqLen || seqLen < 1)\n",
+          "                throw new IllegalArgumentException(\"Invalid series length\");\n",
+          "            for (double x : row) if (!Double.isFinite(x))\n",
+          "                throw new IllegalArgumentException(\"Nonfinite input\");\n",
+          "        }\n"
+        ]
+      ],
+      [
+        14,
+        15,
+        []
+      ],
+      [
+        16,
+        17,
+        []
+      ],
+      [
+        19,
+        21,
+        [
+          "    public int[] fit() {\n",
+          "        fitStarted = lastProgress = System.nanoTime();\n",
+          "        distances = new double[data.size()][];\n",
+          "        distanceComputations = cacheHits = 0;\n",
+          "        System.out.println(\"PAM exact-cache: n=\" + data.size() + \" k=\" + clusterNum\n",
+          "                + \" cache_max_bytes=\" + 4L * data.size() * (data.size() - 1));\n",
+          "        List<Integer> medoids = initializeMedoids(data.size(), clusterNum);\n",
+          "        boolean changed = true;\n",
+          "        int iter = 0;\n",
+          "        while (changed && iter < 100) {\n",
+          "            int[] clusters = assignClusters(medoids);\n",
+          "            List<Integer> newMedoids = updateMedoids(clusters, medoids);\n",
+          "            changed = !newMedoids.equals(medoids);\n",
+          "            medoids = newMedoids;\n",
+          "            iter++;\n",
+          "            System.out.println(\"PAM iteration=\" + iter + \" medoids=\" + medoids\n",
+          "                    + \" dtw_computations=\" + distanceComputations\n",
+          "                    + \" elapsed_seconds=\" + elapsed());\n",
+          "        }\n",
+          "        labels = assignClusters(medoids);\n",
+          "        System.out.println(\"PAM complete: iterations=\" + iter\n",
+          "                + \" dtw_computations=\" + distanceComputations + \" cache_hits=\" + cacheHits);\n"
+        ]
+      ],
+      [
+        24,
+        42,
+        [
+          "    private List<Integer> initializeMedoids(int n, int k) {\n",
+          "        Random rand = new Random(Long.getLong(\"section85.seed\", 24301L));\n",
+          "        List<Integer> medoids = new ArrayList<>();\n",
+          "        while (medoids.size() < k) {\n",
+          "            int medoid = rand.nextInt(n);\n",
+          "            if (!medoids.contains(medoid)) medoids.add(medoid);\n"
+        ]
+      ],
+      [
+        43,
+        48,
+        [
+          "        return medoids;\n"
+        ]
+      ],
+      [
+        50,
+        57,
+        [
+          "    private int[] assignClusters(List<Integer> medoids) {\n",
+          "        int[] clusters = new int[data.size()];\n",
+          "        for (int i = 0; i < data.size(); i++) {\n",
+          "            double minDist = Double.MAX_VALUE;\n",
+          "            int closest = -1;\n",
+          "            for (int medoid : medoids) {\n",
+          "                double d = distance(i, medoid);\n",
+          "                if (d < minDist) { minDist = d; closest = medoid; }\n",
+          "            }\n",
+          "            if (closest < 0) throw new IllegalStateException(\"No finite medoid distance\");\n",
+          "            clusters[i] = closest;\n",
+          "        }\n",
+          "        return clusters;\n",
+          "    }\n",
+          "\n",
+          "    private double totalCost(int[] clusters) {\n",
+          "        double cost = 0;\n",
+          "        for (int i = 0; i < data.size(); i++) cost += distance(i, clusters[i]);\n",
+          "        return cost;\n",
+          "    }\n",
+          "\n",
+          "    private List<Integer> updateMedoids(int[] clusters, List<Integer> medoids) {\n",
+          "        medoids = new ArrayList<>(medoids); // Keep the reference convergence alias fix.\n",
+          "        double bestCost = totalCost(clusters);\n",
+          "        for (int slot = 0; slot < medoids.size(); slot++) {\n",
+          "            // Other slots stay fixed throughout this slot's candidate scan.\n",
+          "            // Replacing the slot costs min(distance to candidate, best other).\n",
+          "            double[] other = new double[data.size()];\n",
+          "            Arrays.fill(other, Double.MAX_VALUE);\n",
+          "            for (int i = 0; i < data.size(); i++) {\n",
+          "                for (int pos = 0; pos < medoids.size(); pos++) if (pos != slot) {\n",
+          "                    double d = distance(i, medoids.get(pos));\n",
+          "                    if (d < other[i]) other[i] = d;\n",
+          "                }\n",
+          "            }\n",
+          "            for (int candidate = 0; candidate < data.size(); candidate++) {\n",
+          "                if (!medoids.contains(candidate)) {\n",
+          "                    double cost = 0;\n",
+          "                    // Preserve the exact reference sample summation order;\n",
+          "                    // do not use cost deltas, parallel reductions or pruning.\n",
+          "                    for (int i = 0; i < data.size(); i++) {\n",
+          "                        double d = distance(i, candidate);\n",
+          "                        cost += d < other[i] ? d : other[i];\n",
+          "                    }\n",
+          "                    if (cost < bestCost) {\n",
+          "                        bestCost = cost;\n",
+          "                        medoids.set(slot, candidate); // Immediate reference-order acceptance.\n",
+          "                    }\n",
+          "                }\n",
+          "                progress(slot, candidate);\n"
+        ]
+      ],
+      [
+        62,
+        76,
+        [
+          "    private double distance(int a, int b) {\n",
+          "        if (a == b) return 0;\n",
+          "        if (a > b) { int t = a; a = b; b = t; }\n",
+          "        double[] row = distances[a];\n",
+          "        if (row == null) {\n",
+          "            row = new double[data.size() - a - 1];\n",
+          "            Arrays.fill(row, Double.NaN);\n",
+          "            distances[a] = row;\n"
+        ]
+      ],
+      [
+        77,
+        78,
+        [
+          "        int offset = b - a - 1;\n",
+          "        double value = row[offset];\n",
+          "        if (Double.isNaN(value)) {\n",
+          "            value = dtw(data.get(a), data.get(b));\n",
+          "            if (!Double.isFinite(value)) throw new IllegalStateException(\"Nonfinite DTW\");\n",
+          "            row[offset] = value;\n",
+          "            distanceComputations++;\n",
+          "        } else cacheHits++;\n",
+          "        return value;\n"
+        ]
+      ],
+      [
+        80,
+        84,
+        [
+          "    /** Same abs-cost, unconstrained DTW recurrence, using two reusable rows. */\n",
+          "    public double dtw(double[] s, double[] t) {\n",
+          "        int width = t.length + 1;\n",
+          "        if (previousRow.length != width) {\n",
+          "            previousRow = new double[width];\n",
+          "            currentRow = new double[width];\n"
+        ]
+      ],
+      [
+        85,
+        86,
+        [
+          "        double[] prev = previousRow, curr = currentRow;\n",
+          "        Arrays.fill(prev, Double.POSITIVE_INFINITY);\n",
+          "        prev[0] = 0;\n",
+          "        for (int i = 1; i <= s.length; i++) {\n",
+          "            curr[0] = Double.POSITIVE_INFINITY;\n",
+          "            for (int j = 1; j <= t.length; j++) {\n",
+          "                double cost = Math.abs(s[i - 1] - t[j - 1]);\n",
+          "                curr[j] = cost + Math.min(Math.min(prev[j], curr[j - 1]), prev[j - 1]);\n",
+          "            }\n",
+          "            double[] swap = prev; prev = curr; curr = swap;\n",
+          "        }\n",
+          "        previousRow = prev; currentRow = curr;\n",
+          "        return prev[t.length];\n"
+        ]
+      ],
+      [
+        88,
+        107,
+        [
+          "    private double elapsed() { return (System.nanoTime() - fitStarted) / 1e9; }\n"
+        ]
+      ],
+      [
+        108,
+        148,
+        [
+          "    private void progress(int slot, int candidate) {\n",
+          "        long now = System.nanoTime();\n",
+          "        if (now - lastProgress >= 5_000_000_000L) {\n",
+          "            System.out.println(\"PAM progress: slot=\" + (slot + 1) + \"/\" + clusterNum\n",
+          "                    + \" candidate=\" + (candidate + 1) + \"/\" + data.size()\n",
+          "                    + \" dtw_computations=\" + distanceComputations\n",
+          "                    + \" elapsed_seconds=\" + elapsed());\n",
+          "            lastProgress = now;\n"
+        ]
+      ],
+      [
+        150,
+        176,
+        [
+          "}\n"
+        ]
+      ]
+    ]
+  },
+  {
+    "upstream": "java/src/main/java/org/wFCM.java",
+    "destination": "java/org/wFCM.java",
+    "sha256": "ef8973a31a05902065cecbe88061c4517290a41ed96b5ca1c8d840e4bb1825b9",
+    "edits": [
+      [
+        100,
+        101,
+        [
+          "        Random random = new Random(Long.getLong(\"section85.seed\", 24301L));\n"
+        ]
+      ],
+      [
+        116,
+        116,
+        [
+          "            if (indexes.isEmpty()) indexes.add(random.nextInt(labels.length));\n"
+        ]
+      ]
+    ]
+  },
+  {
+    "upstream": "java/src/main/java/org/util/Complex.java",
+    "destination": "java/org/util/Complex.java",
+    "sha256": "8732bfe9686d0030dce0c3d5fbc105f82628101fe2131963edd3389d006c5a14"
+  },
+  {
+    "upstream": "java/src/main/java/org/util/DataLoader.java",
+    "destination": "java/org/util/DataLoader.java",
+    "sha256": "b93d9417578a18e2187d174ecd004c75b2aa8e12fff28fa1db6dba8ff09bb9ed"
+  },
+  {
+    "upstream": "java/src/main/java/org/util/FFT.java",
+    "destination": "java/org/util/FFT.java",
+    "sha256": "94e09fed869e2687fa3d3f4390f0c0da87d32fdbd268b114d159fca845c86579"
+  },
+  {
+    "upstream": "java/src/main/java/org/util/LinearRegression.java",
+    "destination": "java/org/util/LinearRegression.java",
+    "sha256": "fe9f5bc2b695b2364ba3558d77038fed83a958ec89378734fcccc8f2920b2c9b"
+  },
+  {
+    "upstream": "java/src/main/java/org/util/Metric.java",
+    "destination": "java/org/util/Metric.java",
+    "sha256": "0f3fd931cf7ab6afefed52239fe76ee26df85274bad361fab67ff57b11058610"
+  }
+]

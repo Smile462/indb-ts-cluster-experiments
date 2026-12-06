@@ -1,0 +1,262 @@
+{
+  "ChlorineConcentration": {
+    "n": 4307,
+    "l": 166,
+    "k": 3,
+    "train": 467,
+    "test": 3840,
+    "filename": "air.csv",
+    "sha256": {
+      "import.csv": "09ec67578d10721e4d4aba9c4c777f904f71d5dbc4113832f85bb0317e2ebd5c",
+      "samples.tsv": "099b3dc3813ccd281e5e5997575069f2d2c3e644e3e72249b01fe8cc6a61a1d1",
+      "labels.csv": "be9bea84063e9afc1d54b97365e886ed5b86f5aa9540cf3c560367a6a009180b"
+    }
+  },
+  "FreezerRegularTrain": {
+    "n": 3000,
+    "l": 301,
+    "k": 2,
+    "train": 150,
+    "test": 2850,
+    "filename": "FreezerRegularTrain.csv",
+    "sha256": {
+      "import.csv": "b70091890db31ed866fca68bcef9e51b60964f1b158f4c13bbe88c71dafa56c6",
+      "samples.tsv": "8291f9ac0d268c3d5b949c6ab9f1c14f87f9da83a447a7d92d08a8e01d41cfd9",
+      "labels.csv": "3cb8b1116a7e1109317fc2a7cc1b99c6898d6cff97526e6537b2718fba409552"
+    }
+  },
+  "Plane": {
+    "n": 210,
+    "l": 144,
+    "k": 7,
+    "train": 105,
+    "test": 105,
+    "filename": "Plane.csv",
+    "sha256": {
+      "import.csv": "af032e49762e6e381330751c7af20a4df053eb678e5d11e6f13291d8a5e12c3e",
+      "samples.tsv": "4cec037200f2304adcc636bce5263f410efc70561c886874fd0639d250f291f2",
+      "labels.csv": "79d0c6a62bcb9af82e76167d1364dfcf26d8366db1b883c504fd0f49ef20b890"
+    }
+  },
+  "BME": {
+    "n": 180,
+    "l": 128,
+    "k": 3,
+    "train": 30,
+    "test": 150,
+    "filename": "BME.csv",
+    "sha256": {
+      "import.csv": "33d82373df8282f0783e26edde392aac117a0b4a38ba070abb9b00eac43efc98",
+      "samples.tsv": "3ae393784c718dc6e570daee52438fc9d2f4669e568c7e3d19850621b4f8811b",
+      "labels.csv": "b2ef8fccab9e656f18a460eaae8264f05e500d1cb0b48b37f32f1dd0703ce38a"
+    }
+  },
+  "CBF": {
+    "n": 930,
+    "l": 128,
+    "k": 3,
+    "train": 30,
+    "test": 900,
+    "filename": "CBF.csv",
+    "sha256": {
+      "import.csv": "4f83a5207cde6c5d9be58a27704e5ccd70d245212b55e68226b168c5b4814e4b",
+      "samples.tsv": "733d389553edb0704528aeceb1a240e264affaa625fbdd11fc6f1d7c614984b8",
+      "labels.csv": "eed3f4626e3c79a10ed8f5b197d1247da29bb49cc45580b8375b99d061abc920"
+    }
+  },
+  "Coffee": {
+    "n": 56,
+    "l": 286,
+    "k": 2,
+    "train": 28,
+    "test": 28,
+    "filename": "Coffee.csv",
+    "sha256": {
+      "import.csv": "1f2b17c4fe1c07e640023dd0ca593cfa2719d0f8f9dc6186f60993414869f98d",
+      "samples.tsv": "c8ff1bac63d943d5156592c2cff7e820c81ee768b23ad843fe5f843f862b1983",
+      "labels.csv": "281bc4815bdb78de65c0876ed338afe05f987705b595c9d8d5e7432a0d380e51"
+    }
+  },
+  "Meat": {
+    "n": 120,
+    "l": 448,
+    "k": 3,
+    "train": 60,
+    "test": 60,
+    "filename": "Meat.csv",
+    "sha256": {
+      "import.csv": "30dd89b45063eadabf5e9a91ac7b36b044d231673573642c3fd1569fd27160b8",
+      "samples.tsv": "7526ee8134c5a4374c39023c084cc56c8de85b060066121c4c9e9cff666aff9d",
+      "labels.csv": "2b139d08f17f9dc372fd91c6f28ebe07da965be81d731fd355140fd216636da6"
+    }
+  },
+  "DiatomSizeReduction": {
+    "n": 322,
+    "l": 345,
+    "k": 4,
+    "train": 16,
+    "test": 306,
+    "filename": "DiatomSizeReduction.csv",
+    "sha256": {
+      "import.csv": "e249e75af71626523f8bcaab2dae2b988727892978b25a350717369bb9158a4f",
+      "samples.tsv": "bf830513d6a6012d9c290bd04dcf8595d0aad1478a65f31fadda8543a81358ad",
+      "labels.csv": "4a9386b860baf5bdbf634ae329b2dd6c3d33916d855250a3c4e98dc240f15f48"
+    }
+  },
+  "DistalPhalanxOutlineAgeGroup": {
+    "n": 539,
+    "l": 80,
+    "k": 3,
+    "train": 400,
+    "test": 139,
+    "filename": "DistalPhalanxOutlineAgeGroup.csv",
+    "sha256": {
+      "import.csv": "275b3f1ed668536fc30f3ea86a816549bd20e222b7eb52243b7fcd4bd58f0276",
+      "samples.tsv": "27e19e434ccbe29f3899e3056ec5bbd91e27443a72de46082580bbbc31d6944f",
+      "labels.csv": "477d11c50f6ed3367d17dc2e6f90877972de5205143082752a49e7c78cfc463b"
+    }
+  },
+  "ECG5000": {
+    "n": 5000,
+    "l": 140,
+    "k": 5,
+    "train": 500,
+    "test": 4500,
+    "filename": "ecg.csv",
+    "sha256": {
+      "import.csv": "15676bc68f34833ae80771caad6d86648468dcd486c49dd6e4cace6da4116d57",
+      "samples.tsv": "338385c4e88b9c8ebb0b11f5ac88aa8a5aa95e22b5f94b5fd95a36131f2e34a7",
+      "labels.csv": "d4faac249944226ec570593d7220847e5543d0edecbc74d8c5bd199a9155ef6b"
+    }
+  },
+  "ElectricDevices": {
+    "n": 16637,
+    "l": 96,
+    "k": 7,
+    "train": 8926,
+    "test": 7711,
+    "filename": "ElectricDevices.csv",
+    "sha256": {
+      "import.csv": "ce49d6f54e9a2dec1a3e2eaf090777cdbe87e125aefe597030a7b9198ab2214f",
+      "samples.tsv": "e2b8903e015ce61bc6e383cb0953cae2074392449122f7e03238a5c72bfb1ed9",
+      "labels.csv": "0c1b476e3b85c8d55d9fb76871591a85dbd519c9e9c300562b7bf243f23e74d1"
+    }
+  },
+  "Computers": {
+    "n": 500,
+    "l": 720,
+    "k": 2,
+    "train": 250,
+    "test": 250,
+    "filename": "Computers.csv",
+    "sha256": {
+      "import.csv": "4d0f624c7ea6cdf35276e25059e1a242edaf3d33870f2de0110e37067d23f39a",
+      "samples.tsv": "9a269daf51b2e65c5922078f46e8cc1876f5779325a2a5b8cab73273d03e1d89",
+      "labels.csv": "4033343e91ba5fe81769618c5f509dc69fe884b1dc7bf6a67f97d5cca5be3499"
+    }
+  },
+  "Worms": {
+    "n": 258,
+    "l": 900,
+    "k": 5,
+    "train": 181,
+    "test": 77,
+    "filename": "Worms.csv",
+    "sha256": {
+      "import.csv": "30c198109959b7292ba4ed39cc6bf5ffeac2834838441617000c75a6ed02dd90",
+      "samples.tsv": "23fe726cc42b966ec55c0b9bef099787eb4334d542b50b3d8300be376dc1a545",
+      "labels.csv": "0a6a1e589dc976ce70131eddf3ebf5f7dda473c388e559479d66a1e970833c26"
+    }
+  },
+  "Haptics": {
+    "n": 463,
+    "l": 1092,
+    "k": 5,
+    "train": 155,
+    "test": 308,
+    "filename": "Haptics.csv",
+    "sha256": {
+      "import.csv": "85040c1280f57a5e495cda7c4f9b3c70875f6367546c5d5800670181f1da0bee",
+      "samples.tsv": "09c479bffdf0c498702176f95f402064ec22417b9a31b2fd8e63ae2cc27c8b20",
+      "labels.csv": "56bf33ecb9aed61cdc6fbd83e66be37d25bbb44dc7cb94b99cfe8b931d2a6707"
+    }
+  },
+  "ItalyPowerDemand": {
+    "n": 1096,
+    "l": 24,
+    "k": 2,
+    "train": 67,
+    "test": 1029,
+    "filename": "ItalyPowerDemand.csv",
+    "sha256": {
+      "import.csv": "d07e19a2fd3e21941defcb84f7dfe660a6d041cf4de661609a1aeee1c822370b",
+      "samples.tsv": "f7a8ccc5db1e765fea9e288b4f3e5edd3e0c0bdafb6deff7538be837f09d6072",
+      "labels.csv": "c103961c65a1a740fe8858578b7908adec6f42f2a2d5af479c38e027625504a1"
+    }
+  },
+  "PowerCons": {
+    "n": 360,
+    "l": 144,
+    "k": 2,
+    "train": 180,
+    "test": 180,
+    "filename": "PowerCons.csv",
+    "sha256": {
+      "import.csv": "ed6964c55c8fc068f8f41c18d431f7f7904b5b2fca810aaa745964c0f74410f4",
+      "samples.tsv": "6791ef9cc4ed0716ac552167af70092aaf2f73e9a313b961c5a0901bbfdfbd23",
+      "labels.csv": "e03f695be7cc6895dfc4d63250a404b7d7ece845bee8f43d5d647eee803c03b3"
+    }
+  },
+  "MelbournePedestrian": {
+    "n": 3633,
+    "l": 24,
+    "k": 10,
+    "train": 1194,
+    "test": 2439,
+    "filename": "MelbournePedestrian.csv",
+    "sha256": {
+      "import.csv": "71130044f09cb2d7578b781ab833afe180b73d46f8776583beae091fb664582c",
+      "samples.tsv": "049877a5c6aac8e70738a1b96bbe17e0d5d29ef957c5523c68339d32ba8488ef",
+      "labels.csv": "dad4e687b881469684a8895eafea065215187e2f78b732411ea5be85958b436d"
+    }
+  },
+  "Chinatown": {
+    "n": 363,
+    "l": 24,
+    "k": 2,
+    "train": 20,
+    "test": 343,
+    "filename": "ChinaTown.csv",
+    "sha256": {
+      "import.csv": "641c7b8f5585f8db5cf9c8ee765d34da91f6af38b27ac3e4fea1377a0da70880",
+      "samples.tsv": "5d8d6c39b397b02213329bf391d951322cb64bf9c6e1fee0550b956401db3482",
+      "labels.csv": "54b989f87c674e5be5a8fb46b8c09c5aee5a2df0e833620984bb07f048a2befc"
+    }
+  },
+  "InsectEPGRegularTrain": {
+    "n": 311,
+    "l": 601,
+    "k": 3,
+    "train": 62,
+    "test": 249,
+    "filename": "InsectEPGRegularTrain.csv",
+    "sha256": {
+      "import.csv": "e524c1a868e2da2b11d829782eabb50e0e3ba70d40615a3332184b99c1c110c5",
+      "samples.tsv": "3849ea44b03b31220ef356518cb675f4f33592fe6781abf30bd7e2709910fafd",
+      "labels.csv": "c74b47ab9ad8222abb9d098464229fecb3788f2216e0e3474c1a95efbd0c43f3"
+    }
+  },
+  "Fungi": {
+    "n": 204,
+    "l": 201,
+    "k": 18,
+    "train": 18,
+    "test": 186,
+    "filename": "Fungi.csv",
+    "sha256": {
+      "import.csv": "308a6d7cfa02ae812dfc11b098f7754078c4f08079f53130d78c4f48829cd0ed",
+      "samples.tsv": "7baf44a6a6f64d0f56e3b7eb6aca8c8553e27b9a07f12706567886861815296d",
+      "labels.csv": "342efca9c3d21ba4634ec7f3c62bb2b1906688cd9e76eb1b4ab6958c3a6775a5"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+name: Verify public experiment
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [iotdb, rocksdb, postgresql]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-java@v4
+        if: matrix.engine == 'iotdb'
+        with:
+          distribution: temurin
+          java-version: '11'
+          cache: maven
+          cache-dependency-path: protocol/engines.json
+      - name: Install build prerequisites
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bison flex libgflags-dev
+          python -m pip install -r requirements.txt
+      - name: Build the pinned database and experiment clients
+        env:
+          ENGINE: ${{ matrix.engine }}
+          JOBS: '3'
+        run: bash scripts/build-linux.sh "$ENGINE"
+      - name: Run a public condition and verify raw plotting
+        env:
+          ENGINE: ${{ matrix.engine }}
+        run: |
+          set -euo pipefail
+          if [[ "$ENGINE" == iotdb ]]; then
+            python scripts/prepare.py quality Plane
+            python scripts/benchmark.py run 8.5 --dataset Plane --method Raw-K --method Chunk-M > "$RUNNER_TEMP/measure.log"
+          else
+            python scripts/prepare.py performance air
+            python scripts/benchmark.py run 8.4 --engine "$ENGINE" --dataset air --condition n=400 --method Chunk-K > "$RUNNER_TEMP/measure.log"
+          fi
+          batch=$(find runs -maxdepth 1 -type d -name 'batch-*' -print -quit)
+          python scripts/plot_raw.py "$batch" plots
+      - name: Exercise Linux disk allocation measurement
+        if: matrix.engine == 'iotdb'
+        run: |
+          python scripts/prepare.py performance air
+          python scripts/sections86_87/prepare_data.py --sections 8.6
+          python scripts/sections86_87/run_experiments.py pilot --sections 8.6 --part disk > "$RUNNER_TEMP/disk.log"

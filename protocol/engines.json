@@ -1,0 +1,14 @@
+{
+  "iotdb": [
+    "Smile462/iotdb-kshape-mshape-clustering",
+    "4239b909ca82a7b800d55cbe11f85a60dc875efc"
+  ],
+  "rocksdb": [
+    "Smile462/indb-ts-cluster-rocksdb",
+    "d737c2f970d5ceedf026dfb6dc581821a2f51d98"
+  ],
+  "postgresql": [
+    "Smile462/indb-ts-cluster-postgresql",
+    "6162bc2ed413812683fc9ea1180fd74fd9c1671a"
+  ]
+}
