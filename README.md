@@ -43,19 +43,19 @@ python scripts/plot_raw.py runs/<batch> plots/air-rocksdb
 | Air and ECG performance | The conference numeric streams are read with the pinned pandas parser and written as timestamp–value pairs. The script verifies the exact benchmark CSV hashes, preserves the existing order, and splits length inputs into at most 10,240 observations per file. |
 | Quality and thresholds | The 20 UCR series use the conference reference numeric tokens and labels in TRAIN-then-TEST order. Samples are consecutive fixed-width rows. Import streams, sample matrices and label files are individually verified against the benchmark hashes. No additional scaling or shuffling is applied during preparation. |
 | GW and TY quantity sweeps | The original conference repository publishes anonymized inputs through Git LFS. The script verifies the public LFS objects and extracts the first 9,600,000 points of each, preserving the numeric tokens. This gives 50,000 GW and 100,000 TY sequences. The 8.6 quantity sweep uses their first 960,000 points. |
-| GW and TY length and layout sweeps | These runs require a separate author-processed stream provided by the reader. Place headerless ASCII `timestamp,value` CSVs at `data/private/gw/length.csv` and `data/private/ty/length.csv` with contiguous zero-based timestamps. GW uses 1,095,360 rows, TY 1,002,240. The first 960,000 observations of each supply the Section 8.3 layouts. The scripts verify the original input digests. |
+| GW and TY length and layout sweeps | Sections 8.2 and 8.6 use the first 1,095,360 GW points and 1,002,240 TY points from the same verified anonymous streams. Section 8.3 builds each page and chunk layout from the first 960,000 points of its dataset. These workloads use the paper's lengths, query windows and layout parameters with the publicly available values. |
 
 The conference paper's experimental repository provides the anonymized data. The fixed reference artifact supplies the UCR numerical inputs, labels and comparison-method sources used in these experiments. [Conference experimental repository](https://github.com/indb-ts-cluster/indb-ts-cluster/tree/e442890cf376e6188b33b614060c22d0faf9d693) · [UCR numerical and baseline reference](https://github.com/KennyL0423/MShapeRelated/tree/9bb34ed93f46ebb2fcb5b6dd032eb3dfdec2317c)
 
 ```sh
 python scripts/prepare.py quality all
 python scripts/prepare.py performance all
-python scripts/industrial.py gw ty
-# Run the next line when the two author-processed input streams are available.
 python scripts/prepare.py performance gw ty
 ```
 
-Here `performance all` prepares Air and ECG. A named dataset works for smaller runs, for example `quality Plane`. For offline preparation, use `--reference <reference-checkout>` with `prepare.py` or `setup_baselines.py`, or `--offline <directory-with-anonymous-CSVs>` with `industrial.py`. Downloads, processed inputs and run outputs live in ignored directories.
+Here `performance all` prepares Air and ECG. For GW and TY, `python scripts/prepare.py performance gw ty` downloads the conference CSVs, verifies their hashes and prepares all six sequence lengths for each dataset. The 8.3 runner builds layouts from those public inputs on demand. For a checkout that already contains lengths or an 8.6 package prepared from the earlier author-processed streams, use a fresh checkout for the public-data runs.
+
+For offline GW and TY preparation, first run `python scripts/industrial.py gw ty --offline <directory-with-anonymous-CSVs>` with the two conference LFS files, then run the same `prepare.py performance gw ty` command. For offline UCR data and baselines, use `--reference <reference-checkout>` with `prepare.py` or `setup_baselines.py`.
 
 Prepare 8.6 and 8.7 after choosing the datasets for the run. Section 8.6 includes each prepared quantity input and its length sweep when available. Section 8.7 needs the four quality inputs named below. Preparation creates immutable section directories. Choose the intended input scope before generating them and use `--verify` to check an existing package.
 
@@ -79,7 +79,8 @@ Use `scripts/benchmark.py plan <section>` to list exact query windows and condit
 
 ```sh
 python scripts/benchmark.py run 8.2 --dataset gw --dataset ty --experiment sequence_number
-python scripts/benchmark.py run 8.3 --dataset air --experiment overlap_length
+python scripts/benchmark.py run 8.2 --dataset gw --dataset ty --experiment sequence_length
+python scripts/benchmark.py run 8.3 --dataset gw --dataset ty
 python scripts/benchmark.py run 8.5 --dataset Plane --method Raw-M --method Page-M --method Chunk-M
 python scripts/sections86_87/run_experiments.py plan --sections 8.6 --part disk
 python scripts/sections86_87/run_experiments.py check --sections 8.7

@@ -1,6 +1,5 @@
-"""Build the published anonymous quantity-sweep inputs from the conference Git LFS objects."""
+"""Prepare the public GW and TY value streams from the conference Git LFS objects."""
 import argparse
-import hashlib
 import shutil
 import tempfile
 import urllib.request
@@ -14,8 +13,6 @@ SOURCES = {
     "ty": ("f21655fcb3d0fd9505b9743cf1542e19d5171aca1dcf1e37c737869b18b3f44d",
            "55c41b259bd67e12c30ac0c834e907ada7d75c67f3c55fa8691d09261a2494d8"),
 }
-LEGACY = {"gw":"1bf056dcb55684d21c4dedaad1703b8c074c0559ca00479169babfbdaeaf67c6",
-          "ty":"aca1ff58cf0863bb37f6ece2a4afdb90201b627d5da228f2b09efb22a3da9dbd"}
 
 def prepare(ds, local=None):
     name = f"anonymous-{ds.upper()}.csv"

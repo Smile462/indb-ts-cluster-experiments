@@ -1,8 +1,6 @@
 """Prepare conference reference series, native DB input, and per-condition layouts."""
 import argparse
 import csv
-import hashlib
-import itertools
 import math
 import shutil
 import tempfile
@@ -12,6 +10,7 @@ from pathlib import Path
 from runtime import ROOT, read, sha, table, write
 import complementary83
 import overlap83_unique
+import industrial
 from section83_layout import assign
 
 DATA = ROOT / "data"
@@ -85,8 +84,7 @@ def quality(name, reference):
 
 def perf_stream(dataset, reference):
     if dataset not in PERFORMANCE:
-        from industrial import prepare
-        return prepare(dataset)
+        return industrial.prepare(dataset)
     import pandas as pd
     name, digest = PERFORMANCE[dataset]
     source_dir = quality(name, reference)
@@ -127,17 +125,13 @@ def prepare_performance(ds, reference):
         raise FileExistsError(f"Length inputs already exist in {final}")
     final.parent.mkdir(parents=True, exist_ok=True)
     alias = {"gw": "jinfeng", "ty": "tianyuan"}.get(ds, ds)
-    source_file = stream if ds in PERFORMANCE else DATA / "private" / ds / "length.csv"
-    rows = rows_from(source_file, size)
-    if ds not in PERFORMANCE:
-        from industrial import LEGACY
-        if hashlib.sha256(b"\n".join(rows)+b"\n").hexdigest()!=LEGACY[ds]:
-            raise ValueError(f"{source_file}: expected the processed length/layout input, see README")
+    rows = rows_from(stream, size)
     with tempfile.TemporaryDirectory(dir=final.parent) as temp:
         folder = Path(temp) / ds
-        number = folder / "sequence_number" / f"{ds}.csv"
-        number.parent.mkdir(parents=True)
-        shutil.copyfile(stream, number)
+        if stream != final / "sequence_number" / f"{ds}.csv":
+            number = folder / "sequence_number" / f"{ds}.csv"
+            number.parent.mkdir(parents=True)
+            shutil.copyfile(stream, number)
         for width in (length//2, length, 2*length, 3*length, 4*length, 5*length):
             dest = folder / "sequence_length" / f"l_{width}"
             dest.mkdir(parents=True)
@@ -151,19 +145,15 @@ def prepare_performance(ds, reference):
 
 
 def layout(dataset, kind, total, length, ratio, overlap):
-    target = DATA / "layouts" / dataset / kind / f"r{ratio}-d{overlap}"
+    cache = DATA / "layouts"
+    if dataset in industrial.SOURCES:
+        # Older industrial layouts used a different value stream.
+        cache = cache / "conference-anonymous"
+    target = cache / dataset / kind / f"r{ratio}-d{overlap}"
     if (target / "layout.json").is_file():
         return target
-    if dataset in PERFORMANCE:
-        source_file = DATA / "8.2" / dataset / "sequence_number" / f"{dataset}.csv"
-    else:
-        source_file = DATA / "private" / dataset / "length.csv"
+    source_file = DATA / "8.2" / dataset / "sequence_number" / f"{dataset}.csv"
     values = rows_from(source_file, total)
-    if dataset not in PERFORMANCE:
-        expected = {"gw":"bfc34062619249311236a22a96c4a463667a5415ddd50f52149b309ecd26489b",
-                    "ty":"daa5035c11baa191eae5351cf643779de47214b69cd6e5cf0f526eab882e7cfa"}
-        if hashlib.sha256(b"\n".join(values)+b"\n").hexdigest()!=expected[dataset]:
-            raise ValueError("The layout input differs from the original processed stream")
     alias = {"gw": "jinfeng", "ty": "tianyuan"}.get(dataset, dataset)
     if kind == "complementary_ratio":
         bounds, _ = complementary83.boundaries(total, length, ratio)
