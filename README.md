@@ -135,4 +135,4 @@ Each condition starts with one warmup. Sections 8.2–8.4 and 8.6–8.7 use five
 
 Database revisions are pinned in the build manifest. [IoTDB 0.13.3](https://github.com/Smile462/iotdb-kshape-mshape-clustering/tree/33d6bbd6962966106b69db4901508f6000cf021b) · [RocksDB](https://github.com/Smile462/indb-ts-cluster-rocksdb/tree/d737c2f970d5ceedf026dfb6dc581821a2f51d98) · [PostgreSQL 18.6](https://github.com/Smile462/indb-ts-cluster-postgresql/tree/6162bc2ed413812683fc9ea1180fd74fd9c1671a) · [Engine pins](protocol/engines.json) · [Dependencies and source provenance](DEPENDENCIES.md)
 
-The [archived experiment configuration](https://github.com/Smile462/indb-ts-cluster-experiments/blob/003f22650b91eb4f93e4d371b5e01cb2f38a2948/protocol/engines.json) pins IoTDB at `4239b909`. The current configuration uses `33d6bbd6`, which includes complete Medoid-Shape candidate windows ending at the last observation of a dense page.
+The current configuration uses `33d6bbd6`, which includes complete Medoid-Shape candidate windows ending at the last observation of a dense page.
