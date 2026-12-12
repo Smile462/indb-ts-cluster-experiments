@@ -20,6 +20,7 @@ from iotdb_measurements import IoTDB, disk_sample, prepared_overlap, query_sampl
 from runtime import (PROGRAMS, RESULTS, RESULTS_ROOT, allocated_rounds, archive_layout, result_reference,
                      round_phase, section_phase, fingerprint, read, sha, table, write)
 from run import metric
+from metadata_timing import REQUIRED
 
 HERE = Path(__file__).resolve().parent
 SCRIPTS = HERE.parent
@@ -95,7 +96,7 @@ def identity(plan, engine, tool_log):
         *sorted(engine.udf.glob("*.jar")), *sorted(p for p in (engine.dist / "conf").rglob("*") if p.is_file()),
         *(ROOT / "scripts" / f for f in ("run.py", "runtime.py", "overlap83_unique.py", "section83_layout.py")),
         *(HERE / f for f in ("run_experiments.py", "experiment_plan.py",
-                             "iotdb_measurements.py", "SectionClient.java")),
+                             "iotdb_measurements.py", "metadata_timing.py", "SectionClient.java")),
     ]
     if not list(engine.dist.glob("lib/iotdb-server-*.jar")) or not list(engine.udf.glob("*.jar")):
         raise ValueError("Missing IoTDB server or clustering UDF JARs")
@@ -276,6 +277,10 @@ def aggregate(task, repeats):
     elif task["part"] == "ri":
         result.update(primary_value=statistics.mean(values), rand_index=statistics.mean(values),
                       ri_sd=statistics.stdev(values))
+        # Keep earlier archives readable. New live samples require every timer.
+        if any("metadata_processing_seconds" in r for r in repeats):
+            for field in REQUIRED:
+                result[field] = statistics.mean(r[field] for r in repeats)
     else:
         if len(set(values)) != 1 or len({r["disk_logical_bytes"] for r in repeats}) != 1:
             raise ValueError("Frozen disk footprint changed between repeats")

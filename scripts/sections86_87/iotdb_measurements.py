@@ -20,6 +20,7 @@ import threading
 import time
 
 from experiment_plan import CHUNK_PAGES, PAGE_POINTS, QUERY_TIMEOUT, SEED
+from metadata_timing import native_fields
 
 sys.path.insert(1, str(Path(__file__).resolve().parents[1]))
 from overlap83_unique import construct, check_geometry
@@ -482,6 +483,7 @@ def query_sample(worker, server, task, snapshot, folder):
         if len(routes) != 1 or routes[0]["incomplete_windows_skipped"] != 0:
             raise ValueError(f"Expected one complete unique-overlap selection: {folder}")
         sample["overlap"] = routes[0]
+        sample.update(native_fields(server_log, sample["engine_query_id"]))
         labels = folder / "labels.csv"
         truth = evaluation / "labels.csv"
         sample.update(rand_index=metric(labels, truth), labels_sha256=sha(labels), truth_sha256=sha(truth))
